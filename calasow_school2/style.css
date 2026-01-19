@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+:root{
+    --color_one:#347433;
+    --color_two:#FFC107;
+    --color_three:#FF6F3C;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    /* padding: 20px; */
+}
+header{
+ background:#FFC107;
+    color:black;
+    padding: 10px 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+
+}
+.logout{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+
+
+}
+.logout:hover{
+    color: var(--color_three);
+
+}
+
+
+
+header h1{
+    margin: 0;
+}
+/* Header left - make logo + title inline and smaller */
+header > div:first-child{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header > div:first-child img{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+header h1{
+    font-size: 1.15rem;
+    margin: 0;
+    line-height: 1;
+}
+header p{
+    margin: 0;
+    align-self: center;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.sidebar{
+    width: 200px;
+  background: var(--color_one);
+    color:black;
+        position: fixed;
+        top: 72px; /* sit below header */
+        left: 0;
+        height: calc(100% - 72px);
+        padding-top: 10px;
+        margin-top: 0;
+}
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li{
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+.sidebar ul li a{
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}   
+.sidebar ul li a:hover{
+    padding: 5px;
+    background: var(--color_three)
+}
+.sidebar ul li a i.bi{
+    margin-right: 10px;
+    font-size: 1.05rem;
+    vertical-align: middle;
+}
+.sidebar ul li a{ display:flex; align-items:center; gap:8px; }
+.content{
+    margin-left: 220px;
+    padding: 20px 20px 60px 20px;
+}
+
+/* New submenu styles */
+.sidebar .sidebar-title{ padding: 12px 16px; color:#fff; font-size:1.05rem; }
+.nav-menu{ list-style:none; padding:0; margin:0; }
+.nav-menu > li{ border-bottom:1px solid rgba(255,255,255,0.06); }
+.nav-menu a{ color:#fff; text-decoration:none; display:flex; align-items:center; gap:8px; padding:12px 16px; }
+.nav-menu a.active{ background: rgba(255,255,255,0.06); }
+.nav-menu .has-sub > .toggle{ cursor:pointer; }
+.nav-menu .submenu{ display:none; list-style:none; padding:0; margin:0; }
+.nav-menu .has-sub.open > .submenu{ display:block; }
+.nav-menu .submenu li a{ padding-left:34px; padding-top:8px; padding-bottom:8px; font-size:0.95rem; }
+
+
+/* When a top-level container follows the sidebar (pages like Students.html),
+   push it to the right so it doesn't sit under the sidebar */
+.sidebar + .container{
+    margin-left: 220px;
+    margin-top: 20px;
+}
+
+.container{
+    margin-left: 0;
+    margin-top: 20px;
+    padding: 0;
+}
+/* Dashboard card styles */
+.dashboard-container{
+    padding: 10px 0 40px 0;
+}
+.dash-card{
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: transform .12s ease, box-shadow .12s ease;
+    min-height: 76px;
+}
+.dash-card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+.dash-card .icon{
+    width: 56px;
+    height: 56px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+.dash-card h5{
+    margin: 0;
+    font-size: 1rem;
+    color: var(--color_one);
+}
+.dash-card .count{
+    margin: 0;
+    font-weight: 700;
+    color: #444;
+}
+.dashboard-link{ text-decoration: none;
+     color: inherit;
+      display: block; }
+.dashboard-link .dash-card{ height:100%; }
+
+.bg-students{ background: #6c5ce7;
+     color: #fff; }
+.bg-teachers{ background: #00b894;
+     color: #fff; }
+.bg-classes{ background: #0984e3; 
+    color: #fff; }
+.bg-exams{ background: #fd79a8;
+     color: #fff; }
+.bg-branches{ background: #e17055;
+     color: #fff; }
+.bg-results{ background: #fdcb6e;
+     color: #fff; }
+h2{
+    color: var(--color_one);
+    margin-bottom: 20px;
+}   
+ 
